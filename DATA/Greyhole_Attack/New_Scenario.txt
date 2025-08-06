@@ -1,0 +1,18 @@
+SINK(0) : num_send = 0, num_recv = 25, cum_delay = 119.605069
+SINK(1) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(2) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(3) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(4) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(5) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(6) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(7) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(8) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(9) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(10) : num_send = 31, num_recv = 0, cum_delay = 0.000000
+SINK(11) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(12) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(13) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(14) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+SINK(15) : num_send = 36, num_recv = 0, cum_delay = 0.000000
+SINK(16) : num_send = 0, num_recv = 0, cum_delay = 0.000000
+God : consumped_energy = 347.692608
